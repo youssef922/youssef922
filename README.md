@@ -13,7 +13,7 @@ I like projects that go all the way: data, training, honest evaluation, and a se
 | Project | What it is | Highlights |
 |---|---|---|
 | **[RF-DETR object detection](https://github.com/youssef922/rfdetr-object-detection)** | Object detection for a second-hand marketplace start-up (Valoca): finds each item in a listing photo | Fine-tuned RF-DETR Medium · **F1 0.92** · beats YOLO11m trained on the same data (recall 0.92 vs 0.75) · FastAPI + Gradio + Docker · [results on new photos](https://github.com/youssef922/rfdetr-object-detection#on-photos-it-has-never-seen) |
-| **[OC-BYTE multi-object tracking](https://github.com/youssef922/mot17-ocbyte)** | Pedestrian tracker written from scratch on MOT17 (ByteTrack + OC-SORT + camera motion compensation + zero-shot DINOv2 appearance) | Full ablation study · leak-free 3-split protocol · **+3.5 HOTA over SORT** · one-command Docker demo |
+| **OC-BYTE multi-object tracking** <br><sub>repository public soon</sub> | Pedestrian tracker written from scratch on MOT17 (ByteTrack + OC-SORT + camera motion compensation + zero-shot DINOv2 appearance) | Full ablation study · leak-free 3-split protocol · **+3.5 HOTA over SORT** · one-command Docker demo |
 | **[LLM ethical alignment](https://github.com/youssef922/llm-ethics-alignment)** | RAG vs DPO on the ETHICS benchmark with Qwen2.5-1.5B | DPO with QLoRA on a **4 GB laptop GPU** · fixed a label-semantics bug (30 % → 67 %) · confidence intervals and significance tests |
 
 ---
